@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f8f4">
+    <meta name="description" content="Find trusted local help for your home, health, bills, and education with Sahulat.">
+    <title>Sahulat - Everyday help, made simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <nav class="site-nav page-container" aria-label="Main navigation">
+            <a class="brand" href="#top" aria-label="Sahulat home">
+                <span class="brand-symbol">S</span><span>Sahulat</span>
+            </a>
+            <input class="menu-check" type="checkbox" id="menuCheck">
+            <label class="menu-toggle" for="menuCheck" aria-label="Toggle navigation"><span></span><span></span><span></span></label>
+            <div class="nav-content">
+                <div class="nav-search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span>Browse local services</span></div>
+                <div class="nav-links">
+                    <a href="#services">Services</a>
+                    <a href="#providers">Find a provider</a>
+                    <a class="nav-bookings" href="#bookings">My bookings</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-inner page-container">
+                <div class="hero-copy">
+                    <span class="eyebrow"><span class="eyebrow-dot"></span> Your neighbourhood, taken care of</span>
+                    <h1>Good help is<br><span>closer than you think.</span></h1>
+                    <p>From a quick home fix to a trusted tutor, find the right local help without the hassle.</p>
+                    <div class="hero-search">
+                        <i class="fa-solid fa-magnifying-glass search-mark" aria-hidden="true"></i>
+                        <span>Find a service in your neighbourhood</span>
+                        <a class="button button-primary" href="#providers">Find help <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="hero-trust"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Local professionals. Clear prices. More peace of mind.</div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="hero-art-circle"></div>
+                    <div class="hero-card hero-card-main">
+                        <span class="hero-card-icon"><i class="fa-solid fa-house"></i></span>
+                        <div><strong>Help, right around the corner</strong><small>Trusted people in your area</small></div>
+                        <span class="hero-card-check"><i class="fa-solid fa-check"></i></span>
+                    </div>
+                    <div class="hero-card hero-card-rating"><span class="rating-star"><i class="fa-solid fa-star"></i></span><strong>4.9</strong><small>community rated</small></div>
+                    <div class="hero-card hero-card-verified"><span><i class="fa-solid fa-check"></i></span><div><strong>Verified</strong><small>local providers</small></div></div>
+                    <div class="hero-illustration">
+                        <div class="illustration-sun"></div><div class="illustration-house"><div class="house-roof"></div><div class="house-body"><span></span><span></span><i></i></div></div>
+                        <div class="illustration-plant"><i></i><i></i><i></i><b></b></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bottom page-container">
+                <span>MADE FOR EVERYDAY LIFE</span><span class="hero-bottom-line"></span><span>One simple place to get things done</span>
+            </div>
+        </section>
+
+        <section class="services-section section-pad" id="services" aria-labelledby="services-title">
+            <div class="page-container">
+                <div class="section-heading">
+                    <div><span class="section-kicker">A little help goes a long way</span><h2 id="services-title">What can we help with?</h2></div>
+                    <p>Good people for the things that matter, all in one place.</p>
+                </div>
+                <div class="service-grid">
+                    <a class="service-card" href="#providers"><span class="service-icon icon-home"><i class="fa-solid fa-house-chimney"></i></span><span class="service-card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span><strong>Home Services</strong><span>Repairs, cleaning &amp; more</span></a>
+                    <a class="service-card" href="#providers"><span class="service-icon icon-health"><i class="fa-solid fa-heart-pulse"></i></span><span class="service-card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span><strong>Health</strong><span>Care that comes closer</span></a>
+                    <a class="service-card" href="#providers"><span class="service-icon icon-bills"><i class="fa-solid fa-wallet"></i></span><span class="service-card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span><strong>Bills &amp; Top-ups</strong><span>Everyday payments, made easy</span></a>
+                    <a class="service-card" href="#providers"><span class="service-icon icon-education"><i class="fa-solid fa-graduation-cap"></i></span><span class="service-card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span><strong>Education</strong><span>Learn and grow with confidence</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="providers-section section-pad" id="providers" aria-labelledby="providers-title">
+            <div class="page-container">
+                <div class="section-heading providers-heading">
+                    <div><span class="section-kicker">Good people. Right nearby.</span><h2 id="providers-title">Meet your local helpers</h2></div>
+                    <p>Browse our local provider list</p>
+                </div>
+                <div class="provider-filters">
+                    <fieldset class="filter-group">
+                        <legend>Service</legend>
+                        <input type="radio" name="category" id="category-all" checked><label for="category-all">All services</label>
+                        <input type="radio" name="category" id="category-home"><label for="category-home">Home</label>
+                        <input type="radio" name="category" id="category-health"><label for="category-health">Health</label>
+                        <input type="radio" name="category" id="category-bills"><label for="category-bills">Bills</label>
+                        <input type="radio" name="category" id="category-education"><label for="category-education">Education</label>
+                    </fieldset>
+                    <fieldset class="filter-group">
+                        <legend>Your area</legend>
+                        <input type="radio" name="area" id="area-all" checked><label for="area-all">All areas</label>
+                        <input type="radio" name="area" id="area-karachi"><label for="area-karachi">Karachi</label>
+                        <input type="radio" name="area" id="area-lahore"><label for="area-lahore">Lahore</label>
+                        <input type="radio" name="area" id="area-islamabad"><label for="area-islamabad">Islamabad</label>
+                        <input type="radio" name="area" id="area-rawalpindi"><label for="area-rawalpindi">Rawalpindi</label>
+                    </fieldset>
+                </div>
+                <div class="provider-grid">
+                    <article class="provider-card category-home area-karachi area-lahore"><div class="provider-card-top"><span class="provider-avatar">AH</span><div class="provider-name-wrap"><h3 class="provider-name">Aamir Hussain</h3><span class="provider-service">Electrician</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.9</span><span><i class="fa-regular fa-comment"></i> 86 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> Gulshan-e-Iqbal, Karachi · Johar Town, Lahore</div><div class="provider-card-actions"><span class="price-label">PKR 1,500 <small>/ visit</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>8 years' experience. Friendly local electrician for home wiring, lights, fans and small repairs.</p><strong>Price: PKR 1,500–4,500</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                    <article class="provider-card category-home area-lahore area-karachi"><div class="provider-card-top"><span class="provider-avatar avatar-blue">ST</span><div class="provider-name-wrap"><h3 class="provider-name">Sana Tariq</h3><span class="provider-service">Home cleaning</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.8</span><span><i class="fa-regular fa-comment"></i> 54 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> DHA, Lahore · Gulshan-e-Iqbal, Karachi</div><div class="provider-card-actions"><span class="price-label">PKR 2,000 <small>/ visit</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>5 years' experience. Dependable home cleaning for kitchens, bathrooms and everyday upkeep.</p><strong>Price: PKR 2,000–5,000</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                    <article class="provider-card category-home area-islamabad area-rawalpindi"><div class="provider-card-top"><span class="provider-avatar avatar-gold">BA</span><div class="provider-name-wrap"><h3 class="provider-name">Bilal Ahmed</h3><span class="provider-service">Plumber</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.7</span><span><i class="fa-regular fa-comment"></i> 42 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> Satellite Town, Rawalpindi · G-11, Islamabad</div><div class="provider-card-actions"><span class="price-label">PKR 1,200 <small>/ visit</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>7 years' experience. Local plumber for leaking taps, blocked drains and bathroom repairs.</p><strong>Price: PKR 1,200–4,000</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                    <article class="provider-card category-health area-lahore area-islamabad"><div class="provider-card-top"><span class="provider-avatar avatar-rose">HM</span><div class="provider-name-wrap"><h3 class="provider-name">Dr. Hira Malik</h3><span class="provider-service">Family physician</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.9</span><span><i class="fa-regular fa-comment"></i> 107 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> DHA, Lahore · G-11, Islamabad</div><div class="provider-card-actions"><span class="price-label">PKR 2,500 <small>/ visit</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>10 years' experience. Registered family doctor offering consultations and follow-up care.</p><strong>Price: PKR 2,500–5,000</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                    <article class="provider-card category-health area-karachi area-rawalpindi"><div class="provider-card-top"><span class="provider-avatar">UQ</span><div class="provider-name-wrap"><h3 class="provider-name">Usman Qureshi</h3><span class="provider-service">Physiotherapist</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.8</span><span><i class="fa-regular fa-comment"></i> 63 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> Gulshan-e-Iqbal, Karachi · Rawalpindi</div><div class="provider-card-actions"><span class="price-label">PKR 2,000 <small>/ visit</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>6 years' experience. Supportive physiotherapy focused on mobility, pain management and recovery.</p><strong>Price: PKR 2,000–4,500</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                    <article class="provider-card category-bills area-lahore area-islamabad"><div class="provider-card-top"><span class="provider-avatar avatar-gold">RI</span><div class="provider-name-wrap"><h3 class="provider-name">Rafay Iqbal</h3><span class="provider-service">Bill payments</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.7</span><span><i class="fa-regular fa-comment"></i> 31 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> Johar Town, Lahore · G-11, Islamabad</div><div class="provider-card-actions"><span class="price-label">PKR 100 <small>/ service</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>4 years' experience. A helpful local contact for utility bill payments and confirmation.</p><strong>Price: PKR 100–500</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                    <article class="provider-card category-education area-lahore area-rawalpindi"><div class="provider-card-top"><span class="provider-avatar avatar-blue">HR</span><div class="provider-name-wrap"><h3 class="provider-name">Hamza Raza</h3><span class="provider-service">Math tutor</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.9</span><span><i class="fa-regular fa-comment"></i> 71 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> Johar Town, Lahore · Rawalpindi</div><div class="provider-card-actions"><span class="price-label">PKR 1,500 <small>/ lesson</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>6 years' experience. Patient maths tutor who makes tricky concepts easier, step by step.</p><strong>Price: PKR 1,500–3,000</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                    <article class="provider-card category-education area-lahore area-islamabad"><div class="provider-card-top"><span class="provider-avatar avatar-rose">AN</span><div class="provider-name-wrap"><h3 class="provider-name">Ayesha Noor</h3><span class="provider-service">English tutor</span></div><span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span></div><div class="provider-meta"><span class="provider-rating"><i class="fa-solid fa-star"></i> 4.9</span><span><i class="fa-regular fa-comment"></i> 58 reviews</span></div><div class="provider-area"><i class="fa-solid fa-location-dot"></i> DHA, Lahore · G-11, Islamabad</div><div class="provider-card-actions"><span class="price-label">PKR 1,200 <small>/ lesson</small></span><details class="provider-details"><summary class="details-button">View profile <i class="fa-solid fa-arrow-right"></i></summary><div class="provider-profile"><p>5 years' experience. Friendly English lessons for students and beginners, building confidence.</p><strong>Price: PKR 1,200–2,800</strong><a href="#bookingSection">Book now <i class="fa-solid fa-arrow-right"></i></a></div></details></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-section section-pad" id="bookingSection" aria-labelledby="booking-title">
+            <div class="page-container booking-layout">
+                <div class="booking-intro">
+                    <span class="section-kicker">Make it official</span><h2 id="booking-title">Request a booking</h2>
+                    <p>Share a few details for the provider you would like to book.</p>
+                    <div class="selected-provider"><span class="provider-avatar"><i class="fa-solid fa-calendar-check"></i></span><div><strong>Booking request</strong><small>Choose your local provider above</small></div></div>
+                </div>
+                <form class="booking-form" action="#bookingSection" method="get">
+                    <div class="booking-top"><div class="booking-number"><i class="fa-solid fa-calendar-check"></i><span>BOOKING REQUEST</span></div><div class="booking-steps"><span class="booking-step-active"><i class="fa-solid fa-user"></i> Your details</span><span><i class="fa-solid fa-circle-check"></i> Provider confirmation</span></div></div>
+                    <div class="form-heading"><h3>Tell us what you need</h3><span><i class="fa-solid fa-lock"></i> Demo form</span></div>
+                    <div class="form-grid">
+                        <label class="form-field">Full name<input type="text" autocomplete="name" minlength="2" maxlength="60" required placeholder="e.g. Ayesha Khan"></label>
+                        <label class="form-field">Phone number<input type="tel" autocomplete="tel" inputmode="tel" pattern="(03[0-9]{9}|\+923[0-9]{9})" required placeholder="03XX XXXXXXX"></label>
+                        <label class="form-field">Your area<select required><option value="">Choose your area</option><option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Rawalpindi</option></select></label>
+                        <label class="form-field">Preferred date<input type="date" required></label>
+                        <label class="form-field form-field-wide">Preferred time<select required><option value="">Choose a time</option><option>Morning · 9 am – 12 pm</option><option>Afternoon · 12 pm – 4 pm</option><option>Evening · 4 pm – 8 pm</option></select></label>
+                        <label class="form-field form-field-wide">A few details about what you need<textarea rows="3" minlength="5" maxlength="500" required placeholder="Tell your provider a little more"></textarea></label>
+                    </div>
+                    <p class="form-message is-error">Demo only: fields are checked by your browser, but requests are not sent or saved without JavaScript and a server.</p>
+                    <div class="form-actions"><button class="button button-primary" type="submit">Check details <i class="fa-solid fa-arrow-right"></i></button><a class="text-button" href="#providers">Back to providers</a></div>
+                </form>
+            </div>
+        </section>
+
+        <section class="bookings-section section-pad" id="bookings" aria-labelledby="bookings-title">
+            <div class="page-container">
+                <div class="section-heading"><div><span class="section-kicker">All in one place</span><h2 id="bookings-title">My bookings</h2></div><p>Booking status examples</p></div>
+                <div class="booking-list">
+                    <article class="booking-item"><div class="booking-item-main"><span class="provider-avatar"><i class="fa-solid fa-house"></i></span><div class="booking-item-info"><strong>Home repair <span class="sample-label">Example</span></strong><p>Provider confirmation pending</p></div></div><div class="booking-item-side"><span class="status-chip">Pending</span></div></article>
+                    <article class="booking-item"><div class="booking-item-main"><span class="provider-avatar avatar-blue"><i class="fa-solid fa-book-open"></i></span><div class="booking-item-info"><strong>Tutoring <span class="sample-label">Example</span></strong><p>Local lesson booking</p></div></div><div class="booking-item-side"><span class="status-chip status-confirmed">Confirmed</span></div></article>
+                </div>
+                <div class="status-guide"><span class="status-chip status-completed">Completed</span><span class="status-chip status-cancelled">Cancelled</span><span class="status-note">Status examples only — bookings aren't saved in this HTML/CSS version.</span></div>
+            </div>
+        </section>
+        <section class="closing-banner"><div class="page-container closing-inner"><div><span>SMALL TASKS, LESS STRESS</span><h2>Make room for what matters.</h2><p>Let Sahulat help with the rest.</p></div><a class="button button-light" href="#providers">Find your helper <i class="fa-solid fa-arrow-right"></i></a></div></section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-container footer-main">
+            <div class="footer-about"><a class="brand footer-brand" href="#top"><span class="brand-symbol">S</span><span>Sahulat</span></a><p>Everyday services, made a little easier. Find the right help, from people in your neighbourhood.</p><div class="footer-socials"><a href="#providers" aria-label="Find trusted professionals"><i class="fa-solid fa-user-shield"></i></a><a href="#services" aria-label="Explore services"><i class="fa-solid fa-compass"></i></a><a href="#bookings" aria-label="View bookings"><i class="fa-solid fa-calendar-check"></i></a></div></div>
+            <div class="footer-links"><strong>EXPLORE</strong><a href="#services">Our services</a><a href="#providers">Find a provider</a><a href="#bookings">My bookings</a></div>
+            <div class="footer-links"><strong>POPULAR SERVICES</strong><a href="#providers">Home repairs</a><a href="#providers">Health &amp; wellness</a><a href="#providers">Tutoring</a></div>
+            <div class="footer-note"><span class="footer-spark"><i class="fa-solid fa-heart"></i></span><div><strong>Here for your everyday.</strong><p>Good neighbours are closer than you think.</p><a href="#providers">Find your local helper <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </div>
+        <div class="page-container footer-bottom"><span>© 2026 Sahulat. Made for everyday life.</span><a href="#top">Back to top <i class="fa-solid fa-arrow-up"></i></a></div>
+    </footer>
+</body>
+</html>
